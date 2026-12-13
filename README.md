@@ -63,4 +63,6 @@ npx skills add ./path/to/fumigumi/skills/fumigumi
 
 [設計](docs/spec/specification.md) · [調査記録](docs/research/2026-12-13-writing-skills.md) · [評価方法](evals/README.md) · [試行結果](evals/results.md)
 
-公開先と配布ライセンスは未定です。
+## ライセンス
+
+[MIT License](LICENSE)
